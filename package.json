@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build": "vue-tsc && vite build",
-    "dev": "vite",
+    "build": "node init && vue-tsc && vite build",
+    "dev": "node init && vite",
     "preview": "vite preview"
   },
   "dependencies": {
